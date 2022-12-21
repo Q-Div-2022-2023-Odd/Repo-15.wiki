@@ -14,4 +14,5 @@ Table 1 information Collected by Various Source
 
  |SINO|Components or parts used|Mechanism/working principle identified|Links|
  |----|------------------------|--------------------------------------|-----|
-  01  |   DC Motor             |The dc motor is a motor which converts direct current to mechanical work |https://circuitglobe.com/working-principle-of-a-dc-motor.htm
+  01  |   DC Motor             |The dc motor is a motor which converts direct current to mechanical work |https://circuitglobe.com/working-principle-of-a-dc-motor.htm|
+ 02   | LED lights             |LEDs work on the principle of Electroluminescence| https://www.youtube.com/watch?v=wl45Rrt4j2U|
