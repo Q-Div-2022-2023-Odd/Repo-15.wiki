@@ -26,6 +26,9 @@ Table 1 Question  and  Answer
 |17   |what other feature are expected?                            |should be hygeinic,should remind time of eating,should work round the clock|Function|
 
 
+## PROBLEM  DEFINITION VERSION 1:Design a semi-automatic microgreen system,which is able to utilize nurtrition rich 
+
+
 
 
 
