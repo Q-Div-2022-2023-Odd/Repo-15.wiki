@@ -18,6 +18,6 @@
 
 
 
+![fthv](https://user-images.githubusercontent.com/119914784/209153117-2f32f1ce-f0da-4fd5-a930-9ff540432447.png)
 
-![FUNCTION TREE](https://user-images.githubusercontent.com/119914784/209137054-1d9ed6f3-470e-4977-8d5c-9beb45253059.png)
 
