@@ -43,9 +43,22 @@ Table 1 Question  and  Answer
 ###   Table 3: Objectives identified
 
 
-|
+|SI.NO|  OBJECTIVES |
+|-----|-------------|
+|01|System should be Semi-automatic.|
+|02   |System should be portable.
+|03   | System should be hygienic
+|04  |  System should be User-friendly.|
+
+
+### Design a semi-automatic microgreen system, which is able to do accurate and hygienic capping process,it should be portable and user-friendly
 
 
 
+## 1.4 Identify constraints
+
+Step 1: Prepare a list of design constraints
+ 
+        Table 4: Identified Constraints
 
 
