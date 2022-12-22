@@ -1,1 +1,0 @@
-[https://mail.google.com/mail/u/0?ui=2&ik=a788bdc157&attid=0.1&permmsgid=msg-f:1752731037581640125&th=1852f397a1db01bd&view=att&disp=safe&realattid=f_lbw4dshc0](https://mail.google.com/mail/u/0?ui=2&ik=a788bdc157&attid=0.1&permmsgid=msg-f:1752731037581640125&th=1852f397a1db01bd&view=att&disp=safe&realattid=f_lbw4dshc0)
