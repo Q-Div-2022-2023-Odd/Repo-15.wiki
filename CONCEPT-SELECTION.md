@@ -17,9 +17,13 @@
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
 |Safety|09|datum|"+"|"++"|"0"|
-|Ease of use|8|datum|"-"|"+"|"+"|
-|Portability|9|datum|"-"|"0"|"-"|
-
+|Ease of use|08|datum|"-"|"+"|"+"|
+|Portability|09|datum|"-"|"0"|"-"|
+|Use of standard parts|07|datum|"+"|"+"|"0"|
+|Cost|08|datum|"-"|"+"|"+"|
+|Score(+)|    |"0"|"16"|"41"|"16"|
+|Score (-)|  |"0"|"-25"|"0"|"-18"|
+|Total| |"0"|"-9"|"41"|"-2"|
 
 
 
