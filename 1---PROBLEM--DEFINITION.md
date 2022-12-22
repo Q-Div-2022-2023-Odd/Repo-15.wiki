@@ -25,8 +25,25 @@ Table 1 Question  and  Answer
 |16   |Should system utilize  domestically or commercially         |       Domestically                 |        Objective            |
 |17   |what other feature are expected?                            |should be hygeinic,should remind time of eating,should work round the clock|Function|
 
+1.2 BASIC SURVEY AND REQUIREMENTS
 
-## PROBLEM  DEFINITION VERSION 1:Design a semi-automatic microgreen system,which is able to utilize nurtrition rich 
+### Table 2: Observation from a literature survey
+
+
+|SI.NO|OBSERVATION  FROM SURVEYS|REQUIREMENTS|
+|-----|-------------------------|------------|
+|01| Weight of system|It should be easy to carry and handle|
+|02|No of operations|         |
+|03|Cost|Machine should be built with minimum budget|
+|04|Materials to be used | Materials used to build, must be non toxic and light weight|
+
+
+# 1.3 Identifying Client's Objectives
+
+###   Table 3: Objectives identified
+
+
+|
 
 
 
