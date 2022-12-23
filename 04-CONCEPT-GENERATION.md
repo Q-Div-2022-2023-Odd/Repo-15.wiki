@@ -33,7 +33,7 @@
        
 |SI.NO|  Sub functions  | Means1  |Means2  |Means3  |Means4 |
 |-----|-----------------|---------|--------|--------|-------|
-|01   | watering        |spray|direct contact| Watering tub| tubManual|
+|01   | watering        |spray|direct contact| Watering tub| Manual|
 |02   |  seed storing   |bowl |box  |glass tumbler| plastic clamshell container|
 |03   | seed dispensing| Gravity|   tool|     manual pouring|
 |04   |  growing medium|hemp mat |vermiculites |coconut coir |Biostrate|
