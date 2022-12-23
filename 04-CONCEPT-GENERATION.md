@@ -38,7 +38,7 @@
 |03   | seed dispensing| Gravity|   tool|     manual pouring|
 |04   |  growing medium|hemp mat |vermiculites |coconut coir |Biostrate|
 |05   |  grow light |T5 lights| T8 lights|  LED| sunlight|
-|06   |Rotation  |Conveyor  beit|Joint wheel|Joint wheel|
+|06   |Rotation  |Conveyor  beit|Joint wheel|Disc Rotation|
 
 
 # D. GENERATED CONCEPTS 
