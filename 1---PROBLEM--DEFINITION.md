@@ -50,8 +50,7 @@ Table 1 Question  and  Answer
 |03   | System should be hygienic
 |04  |  System should be User-friendly.|
 
-
-### Design a semi-automatic microgreen system, which is able to do accurate and hygienic capping process,it should be portable and user-friendly
+### Design a semi-automatic microgreen system, which is able to do accurate and hygienic process,it should be portable and user-friendly
 
 
 
@@ -61,4 +60,17 @@ Step 1: Prepare a list of design constraints
  
         Table 4: Identified Constraints
 
+|SI.NO| C0NSTRAINTS  |
+|-----|--------------|
+|01|System should be less weighted.|
+|02|Dimensions 2 cubic ft|
+|03|It must be made up of non-toxic material.|
+|04|Cost of the System should be within Rs-4000|
+|05|One type seed can be grown|
+|06|The system should produce the yeild in 7days|
+|07|It should be grown without soil|
 
+
+## Problem definition version 1.2 :-
+
+## Design a semi-automatic microgreen system, which is able to do accurate and hygienic processit should be portable and user friendly.System must not exceed the volume of 2 cubic feets.Should be non toxic,grown without soil,system should produce yeild in 7 days and  budget to build should not exceed Rs. 4000.
