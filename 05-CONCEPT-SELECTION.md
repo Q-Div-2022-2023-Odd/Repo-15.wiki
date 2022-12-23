@@ -26,7 +26,17 @@
 |Total| |"0"|"-9"|"41"|"-2"|
 
 
+## B. JUSTIFICATIONS
 
+ Task 3 : Justification for the scores given
+
+|DESIGN NO|Objective  |Score Allocated|Justification for the Score|
+|---------|-----------|---------------|---------------------------|
+|01| Safety|Datum|					
+|  |Ease of Use|Datum|
+|  |Portability|Datum|
+|  |Use of Standard Parts|Datum|
+|  |Cost|Datum|
 
 
 
