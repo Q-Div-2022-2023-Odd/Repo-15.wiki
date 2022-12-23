@@ -32,9 +32,9 @@
 
 |DESIGN NO|Objective  |Score Allocated|Justification for the Score|
 |---------|-----------|---------------|---------------------------|
-|01| Safety|Datum|	datum			
-|  |Ease of Use|Datum|  datum
-|  |Portability|Datum|  datum
+|01| Safety|Datum|				
+|  |Ease of Use|Datum|  
+|  |Portability|Datum|  
 |  |Use of Standard Parts|Datum|
 |  |Cost|Datum|
 
