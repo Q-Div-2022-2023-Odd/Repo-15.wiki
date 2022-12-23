@@ -74,7 +74,7 @@ Step 1: Prepare a list of design constraints
 
 ## Problem definition version 1.2 :-
 
-## Design a semi-automatic microgreen system, which is able to do accurate and hygienic processit should be portable and user friendly.System must not exceed the volume of 2 cubic feets.Should be non toxic,grown without soil,system should produce yeild in 7 days and  budget to build should not exceed Rs. 4000.
+## Design a semi-automatic microgreen system, should be portable .System must not exceed the volume of 2ft*2ft*2ft.Should be non toxic,grown without soil,system should produce yeild in 7 days and  budget to build should not exceed Rs. 4000.
 
 
 
