@@ -52,7 +52,7 @@
 |Rotating mechanism|  Joint wheel|Conveyor belt|Disc Rotation|joint wheel|
 
 
-
+Concept 1:
 
 
 
