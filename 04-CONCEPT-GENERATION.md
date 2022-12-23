@@ -4,8 +4,8 @@
 
  |SI.No|          FUNCTIONS              |
  |-----|---------------------------------|
- |01   |    User friendly                |
- |02   |Can be grown without soil        |
+ |01   |    Storing seeds                |
+ |02   |Watering the system       |
  |03   |Should provide nutrient food in time|
  |04   |Organic, home made food for everyone|
  |05   |Should help even working class people|
