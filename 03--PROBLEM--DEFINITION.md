@@ -33,7 +33,7 @@ Table 1 Question  and  Answer
 |SI.NO|OBSERVATION  FROM SURVEYS|REQUIREMENTS|
 |-----|-------------------------|------------|
 |01| Weight of system|It should be easy to carry and handle|
-|02|No of operations|         |
+|02|No of operations|  around the clock       |
 |03|Cost|Machine should be built with minimum budget|
 |04|Materials to be used | Materials used to build, must be non toxic and light weight|
 
