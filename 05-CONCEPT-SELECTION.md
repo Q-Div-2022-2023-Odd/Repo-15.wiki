@@ -32,11 +32,11 @@
 
 |DESIGN NO|Objective  |Score Allocated|Justification for the Score|
 |---------|-----------|---------------|---------------------------|
-|01| Safety|Datum|				
-|  |Ease of Use|Datum|  
-|  |Portability|Datum|  
-|  |Use of Standard Parts|Datum|
-|  |Cost|Datum|
+|01| Safety|Datum|It is taken as reference|				
+|  |Ease of Use|Datum|It is taken as reference|  
+|  |Portability|Datum|  It is taken as reference|
+|  |Use of Standard Parts|Datum|It is taken as reference|
+|  |Cost|Datum|It is taken as reference|
 |02|Safety|"+"|Less compact|
 | |Ease of Use| "_"|More space occuping|
 | |Portability|"_"|Construcated in different parts|
