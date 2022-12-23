@@ -90,13 +90,12 @@ Step 1: Prepare a list of design functions
 |-----|-------------|
 |01|Seed despensing system|
 |02|Source of light|
-|03|should be  hygienic0|
-|04|should work around the clock |
+|03|should work around the clock |
 
 
 ## Problem definition version 1.3 :-
 
-## Design a semi-automatic microgreen system with the seed despensing system,it should be grown in source of light and should hygienic.It should be work around the clock
+## Design a semi-automatic microgreen system with the seed despensing system,it should be grown in source of light .It should be work around the clock
 
 
 
