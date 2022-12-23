@@ -53,13 +53,25 @@
 | |Use of Standard Parts|"0"|As same as datum|
 | |Cost|"+"|It is cheaper|
 
-SELECTED  DESIGN:
+##  C.SELECTED  DESIGN:
 ![IMG-20221223-WA0001](https://user-images.githubusercontent.com/119671309/209303619-d317f36c-33e2-4fa7-8180-24088b059891.jpg)
 
 
+## D.PRODUCT ARCHITECTURE
 
+### FUNCTIONAL CLUSTERING
 
+![Screenshot_20221222_190606](https://user-images.githubusercontent.com/119914784/209304277-39a80d26-a88f-425a-b13b-6a30d4b3d4d1.png)
 
+###  Subsystem List
+|SI.NO|Subsystem|
+|-----|---------|
+|01    |Water System|
+|02    |Seed|
+|03    |Growth|
+|04   |Mechanism |
+
+	
 
 
 
