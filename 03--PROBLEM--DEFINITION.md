@@ -24,7 +24,7 @@ Table 1 Question  and  Answer
 |14   |Time span to build a system                                 |      15-20 Days                    |        Constraint           |
 |15   |should the system be indoor or outdoor                      |       Indoor                       |        Objective            |
 |16   |Should system utilize  domestically or commercially         |       Domestically                 |        Objective            |
-|17   |what other feature are expected?                            |should be hygeinic,should remind time of eating,should work round the clock|Function|
+|17   |what other feature are expected?                            |should be hygeinic,should work round the clock|Function|
 
 1.2 BASIC SURVEY AND REQUIREMENTS
 
@@ -47,8 +47,8 @@ Table 1 Question  and  Answer
 |SI.NO|  OBJECTIVES |
 |-----|-------------|
 |01|System should be Semi-automatic.|
-|02   |System should be portable.
-|03   | System should be hygienic
+|02   |System should be portable.|
+|03   | System should be hygienic|
 |04  |  System should be User-friendly.|
 
 ### Design a semi-automatic microgreen system, which is able to do accurate and hygienic process,it should be portable and user-friendly
@@ -64,7 +64,7 @@ Step 1: Prepare a list of design constraints
 |SI.NO| C0NSTRAINTS  |
 |-----|--------------|
 |01|System should be less weighted.|
-|02|Dimensions 2 cubic ft|
+|02|Dimensions 2ft*2ft*2ft|
 |03|It must be made up of non-toxic material.|
 |04|Cost of the System should be within Rs-4000|
 |05|One type seed can be grown|
@@ -97,7 +97,7 @@ Step 1: Prepare a list of design functions
 
 ## Problem definition version 1.3 :-
 
-## Design a semi-automatic microgreen system with the seed despensing system,it should be grown in source of light and should hygienic.It should e domestically and work around the clock
+## Design a semi-automatic microgreen system with the seed despensing system,it should be grown in source of light and should hygienic.It should be domestically and work around the clock
 
 
 
