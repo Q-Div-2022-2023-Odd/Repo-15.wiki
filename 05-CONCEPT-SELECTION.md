@@ -53,6 +53,9 @@
 | |Use of Standard Parts|"0"|As same as datum|
 | |Cost|"+"|It is cheaper|
 
+SELECTED  DESIGN:
+
+
 
 
 
