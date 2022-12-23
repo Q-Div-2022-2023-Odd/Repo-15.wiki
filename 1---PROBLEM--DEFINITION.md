@@ -74,3 +74,32 @@ Step 1: Prepare a list of design constraints
 ## Problem definition version 1.2 :-
 
 ## Design a semi-automatic microgreen system, which is able to do accurate and hygienic processit should be portable and user friendly.System must not exceed the volume of 2 cubic feets.Should be non toxic,grown without soil,system should produce yeild in 7 days and  budget to build should not exceed Rs. 4000.
+
+
+
+# 1.5 Establish Functions
+
+
+Step 1: Prepare a list of design functions
+
+          Table 5: Identified Functions
+
+
+|SI.NO|  FUNCTIONS  |
+|-----|-------------|
+|01|Seed despensing system|
+|02|Source of light|
+|03|Domestically|
+|04|should be  hygienic0|
+|05|should work around the clock |
+
+
+## Problem definition version 1.3 :-
+
+## Design a semi-automatic microgreen system with the seed despensing system,it should be grown in source of light and should hygienic.It should e domestically and work around the clock
+
+
+
+
+
+
