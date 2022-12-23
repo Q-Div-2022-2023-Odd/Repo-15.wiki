@@ -38,7 +38,7 @@
 |  |Use of Standard Parts|Datum|
 |  |Cost|Datum|
 
-
+|DESIGN NO.|Objective|Score Allocated|Justification for the score|
 
 
 
