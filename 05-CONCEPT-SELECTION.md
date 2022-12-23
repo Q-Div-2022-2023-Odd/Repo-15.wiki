@@ -37,8 +37,25 @@
 |  |Portability|Datum|  
 |  |Use of Standard Parts|Datum|
 |  |Cost|Datum|
+|02|Safety|"+"|Less compact|
+| |Ease of Use| "_"|More space occuping|
+| |Portability|"_"|Construcated in different parts|
+| |Use of Standard Parts|"+"|Few standard parts mechanism|
+| |Cost|"_"|Expensive|
+|03|Safety|"++"|Harmless|
+| |Ease of Use|"+"| it is light wieght|
+| |Portability|"0"|Made in single|
+| |Use of Standard Parts|"+"|YES|
+| |Cost|"+"|Cheaper  Datum|
+|04|Safety|"0"|As same as datum|
+| |Ease of Use|"+"|Manual mechanism are used|
+| |Portability|"-"|It is made by parts|
+| |Use of Standard Parts|"0"|As same as datum|
+| |Cost|"+"|It is cheaper|
 
-|DESIGN NO.|Objective|Score Allocated|Justification for the score|
+
+
+
 
 
 
