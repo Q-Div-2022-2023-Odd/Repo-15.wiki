@@ -8,7 +8,7 @@
 |Hygiene	 | 09|
 |Portability      |08|
 |Ease of use    |09|
-|        |07|
+|Aesthetic       |07|
 |Cost|08|
 
 
