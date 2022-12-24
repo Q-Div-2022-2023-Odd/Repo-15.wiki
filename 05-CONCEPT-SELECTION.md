@@ -45,7 +45,7 @@
 |03|hygiene|"++"|Harmless|
 | |Ease of Use|"+"| it is light wieght|
 | |Portability|"0"|Made in single|
-| |Use of Standard Parts|"+"|YES|
+| ||"+"|YES|
 | |Cost|"+"|Cheaper  Datum|
 |04|Hygiene|"0"|As same as datum|
 | |Portability|"+"|Manual mechanism are used|
