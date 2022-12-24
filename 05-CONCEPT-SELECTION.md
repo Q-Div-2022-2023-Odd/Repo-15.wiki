@@ -7,7 +7,7 @@
 |----------|-------|
 |Hygiene	 | 09|
 |Portability      |08|
-|Ease of use  Hygiene    |09|
+|Ease of use    |09|
 |        |07|
 |Cost|08|
 
