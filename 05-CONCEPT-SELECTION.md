@@ -67,7 +67,7 @@
 |SI.NO|Subsystem|
 |-----|---------|
 |01    |Water System|
-|02    |Seed|
+|02    |Seed storing and disposing|
 |03    |Growth|
 |04   |Mechanism |
 
