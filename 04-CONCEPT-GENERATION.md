@@ -32,9 +32,7 @@
 |Sl.NO|  Sub functions  | Means1  |Means2  |Means3  |Means4 |
 |-----|-----------------|---------|--------|--------|-------|
 |01   | watering        |spray|direct contact| Watering tub| Manual|
-|02   |  seed storing   |bowl
-![IMG_20221224_161553](https://user-images.githubusercontent.com/119671309/209433585-72719213-be93-4665-9047-e1f2fa64814e.jpg)
- |box  |glass tumbler| plastic clamshell container|
+|02   |  seed storing   |bowl|box  |glass tumbler| plastic clamshell container|
 |03   | seed dispensing| Gravity|   tool|     manual pouring|
 |04   |  growing medium|hemp mat |vermiculites |coconut coir |Biostrate|
 |05   |  grow light |T5 lights| T8 lights|  LED| sunlight|
