@@ -35,7 +35,7 @@
 |02   |Growing medium|hempmat|vermiculites|coconut coir|Biostrate|
 |03   |Seed dispensing|robtics|machine|tool|injector|
 |04   |Grow light|T5 lights|T8 lights|LED|sunlight|
-|05   |Watering|spray|water tub|tap|
+|05   |Watering|spray|water tub|tap|small tank|
 |06   |Rotating mechanism|disc|giant wheel|conveyer belt|
 
 
