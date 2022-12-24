@@ -4,12 +4,10 @@
 
  |SI.No|          FUNCTIONS              |
  |-----|---------------------------------|
- |01   |    Storing seeds                |
- |02   |Watering the system       |
- |03   |seed dispensing|
- |04   |growth of seeds|
- |05   |Rotation of wheel|
- |06   |grow lights        |
+ |01   |Seeding    |
+ |02   |Watering the system |
+ |03   |Mechanism |
+ |04   |Growth|
    
  
 
