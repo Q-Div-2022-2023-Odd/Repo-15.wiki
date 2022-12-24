@@ -49,6 +49,8 @@
 |Grow light|T8 LIGHTS|T5 lights|LED|Sunlight|
 |Rotating mechanism|  Disc Rotation|Conveyor belt|joint wheel|joint wheel
 
+Concept1:
+![IMG_20221224_205152](https://user-images.githubusercontent.com/119671309/209443488-d5ef9063-e8be-4edf-9a46-194db2a1ad9a.jpg)
 
 
 
