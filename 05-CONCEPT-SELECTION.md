@@ -42,7 +42,7 @@
 | |Ease of Use|"_"|Construcated in different parts|
 | ||"+"|Few standard parts mechanism|
 | |Cost|"_"|Expensive|
-|03Safety|"++"|Harmless|
+|03|hygiene|"++"|Harmless|
 | |Ease of Use|"+"| it is light wieght|
 | |Portability|"0"|Made in single|
 | |Use of Standard Parts|"+"|YES|
