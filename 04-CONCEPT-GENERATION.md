@@ -6,12 +6,11 @@
  |-----|---------------------------------|
  |01   |    Storing seeds                |
  |02   |Watering the system       |
- |03   |Should provide nutrient food in time|
- |04   |Organic, home made food for everyone|
- |05   |Should help even working class people|
- |06   |In time nutritious food          |
- |07   |Can be grown anywhere|
- |08   |faster and helthier yield|
+ |03   |seed dispensing|
+ |04   |growth of seeds|
+ |05   |Rotation of wheel|
+ |06   |grow lights        |
+   
  
 
 # B.FUNCTION TREE
