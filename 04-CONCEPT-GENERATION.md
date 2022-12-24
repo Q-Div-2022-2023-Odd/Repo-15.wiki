@@ -31,12 +31,12 @@
        
 |Sl.NO|  Sub functions  | Means1  |Means2  |Means3  |Means4 |
 |-----|-----------------|---------|--------|--------|-------|
-|01   | watering        |spray|direct contact| Watering tub| Manual|
-|02   |  seed storing   |bowl|box  |glass tumbler| plastic clamshell container|
-|03   | seed dispensing| Gravity|   tool|     manual pouring|
-|04   |  growing medium|hemp mat |vermiculites |coconut coir |Biostrate|
-|05   |  grow light |T5 lights| T8 lights|  LED| sunlight|
-|06   |Rotation  |Conveyor  beit|Joint wheel|Disc Rotation|
+|01   | watering:https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fgarden-water-spray-bottle-23815809548.html&psig=AOvVaw2fOA3tgFyoTBMSmnqoGwrY&ust=1671975342304000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCPjs2tWvkvwCFQAAAAAdAAAAABAI
+|02   |  
+|03   | 
+|04   |  
+|05   |  
+|06   |
 
 
 # D. GENERATED CONCEPTS 
