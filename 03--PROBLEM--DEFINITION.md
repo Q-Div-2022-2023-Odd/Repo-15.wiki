@@ -14,7 +14,7 @@ Table 1 Question  and  Answer
 |04   |System should be fixed or portable                          |      portable                      |        Constraint           |
 |05   |What should be the size of system                           |      2ft*2ft*2ft                   |        Constraint           |
 |06   |Should the system be user friendly                          |      YES                           |        Objective            |
-|07   |How many types of seeds has to be grown in system           |     Only 1 type                    |        Constraint           |
+|07   |How many varities of seeds has to be grown in system           |     Only 1 varity                    |        Constraint           |
 |08   | What should be the capacity of water tank                  |     2-3 litres                     |        Objective            |
 |09   |Due you require  seed despensing system                     |       YES                          |        Functions            |
 |10   |What is the capacity of container                           |     200-250 grams                  |        Objective            |
