@@ -37,21 +37,21 @@
 |  |Easy of use|Datum|  It is taken as reference|
 |  |Aesthetic|Datum|It is taken as reference|
 |  |Cost|Datum|It is taken as reference|
-|02|Hygiene|"+"|Less compact|
-| |Portability| "_"|More space occuping|
-| |Easy of Use|"_"|Construcated in different parts|
-| |Aesthetic|"+"|Few standard parts mechanism|
-| |Cost|"_"|Expensive|
-|03|hygiene|"++"|Harmless|
-| |Easy of Use|"+"| it is light wieght|
-| |Portability|"0"|Made in single|
-| |Aesthetic|"+"|YES|
-| |Cost|"+"|Cheaper  Datum|
-|04|Hygiene|"0"|As same as datum|
-| |Portability|"+"|Manual mechanism are used|
-| |Easy of use|"-"|It is made by parts|
-| |Aesthetic|"0"|As same as datum|
-| |Cost|"+"|It is cheaper|
+|02|Hygiene|"+"|it can be maintained cleanly|
+| |Portability| "_"|it occupies more space|
+| |Easy of Use|"_"|it is made up of more compact ness|
+| |Aesthetic|"+"|it has good look compared to others|
+| |Cost|"_"|its is not cost  effective few extra materials are used|
+|03|hygiene|"++"|it can be easily cleaned|
+| |Easy of Use|"+"|it is made with parts and it is compact |
+| |Portability|"0"|it is made vertically therefore it occupies less space|
+| |Aesthetic|"+"|it looks very nice|
+| |Cost|"+"|it is cost friendly due to easy available parts|
+|04|Hygiene|"0"|it is not easily maintained as datum|
+| |Portability|"+"|it is easily movable|
+| |Easy of use|"-"|it is with several mechanism and it is not easy to syncharise|
+| |Aesthetic|"0"|it looks are not that much good as the other design|
+| |Cost|"+"|It is cost friendly in which less cost materials were used|
 
 ##  C.SELECTED  DESIGN:
     
@@ -72,7 +72,6 @@
 |04   |Mechanism |
 
 	
-
 
 
 
