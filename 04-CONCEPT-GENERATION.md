@@ -42,12 +42,12 @@
 # D. GENERATED CONCEPTS 
 |Subfunction    |Concept1  |Concept2  |Concept3  |Concept4|
 |---------------|----------|----------|----------|--------|
-|Watering|Watering tub|spray| MANUAL|Direct contact|
-|Seed Storing|Box|Glass tumbler|bowl|plastic clamshell container|
-|Seed dispensing|manual pouring |Gravity|tool box|manual pouring|
-|Growing medium|Biostrate|vermiculites|hemp mat|Coconut coir|
-|Grow light|T8 LIGHTS|T5 lights|SUNLIGHT|LED|
-|Rotating mechanism|  Joint wheel|Conveyor belt|Disc Rotation|joint wheel
+|Watering|pipe line|spray|Watering tub |tanker|
+|Seed Storing|Bowl|Glass tumbler|box|plastic clamshell container|
+|Seed dispensing|Robotic |machine|tool|injector|
+|Growing medium|hemp mat|vermiculites|Biostrate|Coconut coir|
+|Grow light|T8 LIGHTS|T5 lights|LED|Sunlight|
+|Rotating mechanism|  Disc Rotation|Conveyor belt|joint wheel|joint wheel
 
 
 
