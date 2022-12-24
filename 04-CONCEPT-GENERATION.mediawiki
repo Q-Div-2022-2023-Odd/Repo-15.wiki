@@ -31,11 +31,11 @@
        
 |Sl.NO|  Sub functions  | Means1  |Means2  |Means3  |Means4 |
 |-----|-----------------|---------|--------|--------|-------|
-|01   |Seed Storing|[image](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.meesho.com%2Fhandheld-garden-spray-bottle-chemicals-pesticides-neem-oil-and-weeds-lightweight-pump-pressure-water-sprayer%2Fp%2F62umg&psig=AOvVaw1uVoYYhPqu-1Xxgk8AnCA5&ust=1671978162539000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCPjYlJa6kvwCFQAAAAAdAAAAABAD)
-|02   |Growing medium|  
-|03   |Seed dispensing
-|04   |Grow light
-|05   |Watering|
+|01   |Seed Storing     |bowl     |box     |glass tumbler|clamshell container|
+|02   |Growing medium|hempmat|vermiculites|coconut coir|Biostrate|
+|03   |Seed dispensing|
+|04   |Grow light|T5 lights|T8 lights|LED|sunlight|
+|05   |Watering|spray|water tub|
 |06   |Rotating mechanism|
 
 
