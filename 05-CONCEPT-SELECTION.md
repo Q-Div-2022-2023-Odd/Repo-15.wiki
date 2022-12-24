@@ -5,9 +5,9 @@
 
 |Objectives|Weights|
 |----------|-------|
-|	 | 09|
+|Hygiene	 | 09|
 |Portability      |08|
-|Ease of use       |09|
+|Ease of use  Hygiene    |09|
 |        |07|
 |Cost|08|
 
@@ -16,9 +16,9 @@
 
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-||09|datum|"+"|"++"|"0"|
+|Hygiene|09|datum|"+"|"++"|"0"|
 |Portability|08|datum|"-"|"+"|"+"|
-|Ease of use|09|datum|"-"|"0"|"-"|
+|Ease of use Hygiene|09|datum|"-"|"0"|"-"|
 ||07|datum|"+"|"+"|"0"|
 |cost|08|datum|"-"|"+"|"+"|
 |Score(+)|    |"0"|"16"|"41"|"16"|
@@ -32,22 +32,22 @@
 
 |DESIGN NO|Objective  |Score Allocated|Justification for the Score|
 |---------|-----------|---------------|---------------------------|
-|01| |Datum|It is taken as reference|				
+|01|Hygiene |Datum|It is taken as reference|				
 |  |Portability|Datum|It is taken as reference|  
 |  |Ease of use|Datum|  It is taken as reference|
 |  ||Datum|It is taken as reference|
 |  |Cost|Datum|It is taken as reference|
-|02||"+"|Less compact|
+|02|Hygiene|"+"|Less compact|
 | |Portability| "_"|More space occuping|
 | |Ease of Use|"_"|Construcated in different parts|
 | ||"+"|Few standard parts mechanism|
 | |Cost|"_"|Expensive|
-|03|Safety|"++"|Harmless|
+|03 Hygiene Safety|"++"|Harmless|
 | |Ease of Use|"+"| it is light wieght|
 | |Portability|"0"|Made in single|
 | |Use of Standard Parts|"+"|YES|
 | |Cost|"+"|Cheaper  Datum|
-|04||"0"|As same as datum|
+|04|Hygiene|"0"|As same as datum|
 | |Portability|"+"|Manual mechanism are used|
 | |Ease of use|"-"|It is made by parts|
 | ||"0"|As same as datum|
