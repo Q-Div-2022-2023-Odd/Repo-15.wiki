@@ -95,7 +95,7 @@ Step 1: Prepare a list of design functions
 
 ## Problem definition version 1.3 :-
 
-## Design a Automatic microgreen system with the seed despensing system,it should be grown in source of light .It should be work around the clock
+## Design a Automatic microgreen system with the seed despensing system and storing system it should be grown in source of light.It should be work around the clock
 
 
 
