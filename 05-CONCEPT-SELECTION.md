@@ -5,10 +5,10 @@
 
 |Objectives|Weights|
 |----------|-------|
-|Safety	 | 09|
-|Ease of use|08|
-|Portability|09|
-|Use of standard parts|07|
+|	 | 09|
+|Portability      |08|
+|Ease of use       |09|
+|        |07|
 |Cost|08|
 
 
@@ -16,11 +16,11 @@
 
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Safety|09|datum|"+"|"++"|"0"|
-|Ease of use|08|datum|"-"|"+"|"+"|
-|Portability|09|datum|"-"|"0"|"-"|
-|Use of standard parts|07|datum|"+"|"+"|"0"|
-|Cost|08|datum|"-"|"+"|"+"|
+||09|datum|"+"|"++"|"0"|
+|Portability|08|datum|"-"|"+"|"+"|
+|Ease of use|09|datum|"-"|"0"|"-"|
+||07|datum|"+"|"+"|"0"|
+|cost|08|datum|"-"|"+"|"+"|
 |Score(+)|    |"0"|"16"|"41"|"16"|
 |Score (-)|  |"0"|"-25"|"0"|"-18"|
 |Total| |"0"|"-9"|"41"|"-2"|
@@ -32,25 +32,25 @@
 
 |DESIGN NO|Objective  |Score Allocated|Justification for the Score|
 |---------|-----------|---------------|---------------------------|
-|01| Safety|Datum|It is taken as reference|				
-|  |Ease of Use|Datum|It is taken as reference|  
-|  |Portability|Datum|  It is taken as reference|
-|  |Use of Standard Parts|Datum|It is taken as reference|
+|01| |Datum|It is taken as reference|				
+|  |Portability|Datum|It is taken as reference|  
+|  |Ease of use|Datum|  It is taken as reference|
+|  ||Datum|It is taken as reference|
 |  |Cost|Datum|It is taken as reference|
-|02|Safety|"+"|Less compact|
-| |Ease of Use| "_"|More space occuping|
-| |Portability|"_"|Construcated in different parts|
-| |Use of Standard Parts|"+"|Few standard parts mechanism|
+|02||"+"|Less compact|
+| |Portability| "_"|More space occuping|
+| |Ease of Use|"_"|Construcated in different parts|
+| ||"+"|Few standard parts mechanism|
 | |Cost|"_"|Expensive|
 |03|Safety|"++"|Harmless|
 | |Ease of Use|"+"| it is light wieght|
 | |Portability|"0"|Made in single|
 | |Use of Standard Parts|"+"|YES|
 | |Cost|"+"|Cheaper  Datum|
-|04|Safety|"0"|As same as datum|
-| |Ease of Use|"+"|Manual mechanism are used|
-| |Portability|"-"|It is made by parts|
-| |Use of Standard Parts|"0"|As same as datum|
+|04||"0"|As same as datum|
+| |Portability|"+"|Manual mechanism are used|
+| |Ease of use|"-"|It is made by parts|
+| ||"0"|As same as datum|
 | |Cost|"+"|It is cheaper|
 
 ##  C.SELECTED  DESIGN:
