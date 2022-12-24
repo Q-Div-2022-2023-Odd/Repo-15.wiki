@@ -39,7 +39,7 @@
 |  |Cost|Datum|It is taken as reference|
 |02|Hygiene|"+"|it can be maintained cleanly|
 | |Portability| "_"|it occupies more space|
-| |Easy of Use|"_"|it is made up of more compact ness|
+| |Easy of Use|"_"|it is not made compact|
 | |Aesthetic|"+"|it has good look compared to others|
 | |Cost|"_"|its is not cost  effective few extra materials are used|
 |03|hygiene|"++"|it can be easily cleaned|
