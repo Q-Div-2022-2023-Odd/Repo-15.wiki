@@ -34,23 +34,23 @@
 |---------|-----------|---------------|---------------------------|
 |01|Hygiene |Datum|It is taken as reference|				
 |  |Portability|Datum|It is taken as reference|  
-|  |Ease of use|Datum|  It is taken as reference|
-|  ||Datum|It is taken as reference|
+|  |Easy of use|Datum|  It is taken as reference|
+|  |Aesthetic|Datum|It is taken as reference|
 |  |Cost|Datum|It is taken as reference|
 |02|Hygiene|"+"|Less compact|
 | |Portability| "_"|More space occuping|
-| |Ease of Use|"_"|Construcated in different parts|
-| ||"+"|Few standard parts mechanism|
+| |Easy of Use|"_"|Construcated in different parts|
+| |Aesthetic|"+"|Few standard parts mechanism|
 | |Cost|"_"|Expensive|
 |03|hygiene|"++"|Harmless|
-| |Ease of Use|"+"| it is light wieght|
+| |Easy of Use|"+"| it is light wieght|
 | |Portability|"0"|Made in single|
-| ||"+"|YES|
+| |Aesthetic|"+"|YES|
 | |Cost|"+"|Cheaper  Datum|
 |04|Hygiene|"0"|As same as datum|
 | |Portability|"+"|Manual mechanism are used|
-| |Ease of use|"-"|It is made by parts|
-| ||"0"|As same as datum|
+| |Easy of use|"-"|It is made by parts|
+| |Aesthetic|"0"|As same as datum|
 | |Cost|"+"|It is cheaper|
 
 ##  C.SELECTED  DESIGN:
