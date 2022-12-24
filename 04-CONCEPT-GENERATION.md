@@ -31,7 +31,7 @@
        
 |Sl.NO|  Sub functions  | Means1  |Means2  |Means3  |Means4 |
 |-----|-----------------|---------|--------|--------|-------|
-|01   | watering:https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fgarden-water-spray-bottle-23815809548.html&psig=AOvVaw2fOA3tgFyoTBMSmnqoGwrY&ust=1671975342304000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCPjs2tWvkvwCFQAAAAAdAAAAABAI
+|01   | 
 |02   |  
 |03   | 
 |04   |  
