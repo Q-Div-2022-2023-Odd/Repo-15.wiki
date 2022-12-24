@@ -17,7 +17,7 @@ Table 1 Question  and  Answer
 |07   |How many types of seeds has to be grown in system           |     Only 1 type                    |        Constraint           |
 |08   | What should be the capacity of water tank                  |     2-3 litres                     |        Objective            |
 |09   |Due you require  seed despensing system                     |       YES                          |        Functions            |
-|10   |What is the capacity of container                           |     300-350 grams                  |        Objective            |
+|10   |What is the capacity of container                           |     200-250 grams                  |        Objective            |
 |11   |What should be source of light                              |     Growing Lights                 |        Functions            |
 |12   |Due you want to grow with soil or without soil              |      Without soil                  |        Constraint           |
 |13   |How fast the system should produce the yeild                |      7 days                        |        Constraint           |
