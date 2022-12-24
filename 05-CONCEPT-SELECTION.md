@@ -19,7 +19,7 @@
 |Hygiene|09|datum|"+"|"++"|"0"|
 |Portability|08|datum|"-"|"+"|"+"|
 |Ease of use Hygiene|09|datum|"-"|"0"|"-"|
-||07|datum|"+"|"+"|"0"|
+|Aesthetic|07|datum|"+"|"+"|"0"|
 |cost|08|datum|"-"|"+"|"+"|
 |Score(+)|    |"0"|"16"|"41"|"16"|
 |Score (-)|  |"0"|"-25"|"0"|"-18"|
