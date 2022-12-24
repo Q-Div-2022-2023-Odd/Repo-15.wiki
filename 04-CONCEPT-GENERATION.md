@@ -35,14 +35,14 @@
 |02   |Growing medium|hempmat|vermiculites|coconut coir|Biostrate|
 |03   |Seed dispensing|robtics|machine|tool|injector|
 |04   |Grow light|T5 lights|T8 lights|LED|sunlight|
-|05   |Watering|spray|water tub|tap
+|05   |Watering|spray|water tub|tap|
 |06   |Rotating mechanism|disc|giant wheel|conveyer belt|
 
 
 # D. GENERATED CONCEPTS 
 |Subfunction    |Concept1  |Concept2  |Concept3  |Concept4|
 |---------------|----------|----------|----------|--------|
-|Watering|pipe line|spray|Watering tub |tanker|
+|Watering|tap|spray|Watering tub |tanker|
 |Seed Storing|Bowl|Glass tumbler|box|plastic clamshell container|
 |Seed dispensing|Robotic |machine|tool|injector|
 |Growing medium|hemp mat|vermiculites|Biostrate|Coconut coir|
