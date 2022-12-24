@@ -91,7 +91,7 @@ Step 1: Prepare a list of design functions
 |01|Seed despensing system|
 |02|Source of light|
 |03|should work around the clock |
-
+|04|should store the seeds|
 
 ## Problem definition version 1.3 :-
 
