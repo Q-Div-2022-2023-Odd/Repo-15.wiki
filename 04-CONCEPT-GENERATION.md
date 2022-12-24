@@ -31,12 +31,12 @@
        
 |Sl.NO|  Sub functions  | Means1  |Means2  |Means3  |Means4 |
 |-----|-----------------|---------|--------|--------|-------|
-|01   | 
-|02   |  
-|03   | 
-|04   |  
-|05   |  
-|06   |
+|01   |Seed Storing |
+|02   |Growing medium|  
+|03   |Seed dispensing
+|04   |Grow light
+|05   |Watering|
+|06   |Rotating mechanism|
 
 
 # D. GENERATED CONCEPTS 
