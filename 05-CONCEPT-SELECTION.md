@@ -54,7 +54,7 @@
 | |Cost|"+"|It is cheaper|
 
 ##  C.SELECTED  DESIGN:
-![IMG-20221223-WA0001](https://user-images.githubusercontent.com/119671309/209303619-d317f36c-33e2-4fa7-8180-24088b059891.jpg)
+
 
 
 ## D.PRODUCT ARCHITECTURE
