@@ -35,7 +35,10 @@
 |02|Growing medium|![image](https://user-images.githubusercontent.com/119671309/209457892-d06d4f55-aa3c-4f07-9ba2-7f55e1e735bf.png)hemp mat|![image](https://user-images.githubusercontent.com/119671309/209457938-b009ed5e-5fab-4ad0-8a7f-b5a6af1ef457.png)vermiculites|![image](https://user-images.githubusercontent.com/119671309/209457969-da24af2d-de32-4112-aa60-dc575f37fb5b.png)coconut coir|![image](https://user-images.githubusercontent.com/119671309/209457981-9ded1904-98bc-4b43-98c3-3c15a32043b7.png)biostrate|
 |03|Growlights|![image](https://user-images.githubusercontent.com/119671309/209458028-d2d6b91a-b8a4-4bcf-999d-e07f16a196c7.png)T5lights|![image](https://user-images.githubusercontent.com/119671309/209458045-9db14385-ec7c-4395-b0ac-290c00585f7b.png)T8lights|![image](https://user-images.githubusercontent.com/119671309/209458079-73e3d58f-3c01-4424-bd2f-8fc58d56c6ea.png)LED|![image](https://user-images.githubusercontent.com/119671309/209458106-f0b2fdf9-695d-4ea1-84c5-270a2c2f3ca2.png)sunlight|
 |04|Watering|![image](https://user-images.githubusercontent.com/119671309/209458148-c57c02f0-f817-4fac-afc8-f2d4332d3208.png)spray|![image](https://user-images.githubusercontent.com/119671309/209458202-d8647a5a-71a6-4cb5-8ede-130bc1f85f0b.png)water tub|![image](https://user-images.githubusercontent.com/119671309/209458232-5c7bd816-3a88-4fef-9c11-48e563967141.png)tap|![image](https://user-images.githubusercontent.com/119671309/209458275-7ec0e3ce-2092-4a83-b768-b5e60007f2ca.png)water tank|
-|05|Rotating mechanism|![image](https://user-images.githubusercontent.com/119671309/209458336-26a7a533-9985-4a2f-9798-15afd7ec35da.png)Disc|
+|05|Rotating mechanism|![image](https://user-images.githubusercontent.com/119671309/209458336-26a7a533-9985-4a2f-9798-15afd7ec35da.png)Disc|![IMG-20221225-WA0000](https://user-images.githubusercontent.com/119671309/209458568-180a2e08-8dc5-4d66-b77e-04dbe595040b.jpg)giant wheel|
+![image](https://user-images.githubusercontent.com/119671309/209458608-680a759a-17f0-47c7-912b-0b0a51a5d2b0.png)conveyor belt
+
+
 
 
 
