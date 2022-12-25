@@ -31,12 +31,11 @@
        
 |Sl.NO|  Sub functions  | Means1  |Means2  |Means3  |Means4 |
 |-----|-----------------|---------|--------|--------|-------|
-|01   |Seed Storing     |bowl     |box     |glass tumbler|plastic clamshell container|
-|02   |Growing medium|hempmat|vermiculites|coconut coir|Biostrate|
-|03   |Seed dispensing|robtics|machine|tool|injector|
-|04   |Grow light|T5 lights|T8 lights|LED|sunlight|
-|05   |Watering|spray|water tub|tap|small tank|
-|06   |Rotating mechanism|Disc|giant wheel|conveyer belt|
+|01|Seed storing|![image](https://user-images.githubusercontent.com/119671309/209457719-960aa808-bd95-4562-bc07-826a19e078a1.png)Bowl|![image](https://user-images.githubusercontent.com/119671309/209457768-dda59c69-04a5-4972-834d-36ebbd7fed13.png)box|![image](https://user-images.githubusercontent.com/119671309/209457827-c65ee108-5657-4802-8422-9cfa20288c51.png)glass tumbler|![image](https://user-images.githubusercontent.com/119671309/209457850-5d14b7ae-400a-4cd0-bbd2-f67f8eaa6521.png)clamshell container
+
+
+
+
 
 
 # D. GENERATED CONCEPTS 
