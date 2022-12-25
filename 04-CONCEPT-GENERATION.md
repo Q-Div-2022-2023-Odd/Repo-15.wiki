@@ -32,6 +32,10 @@
 |Sl.NO|  Sub functions  | Means1  |Means2  |Means3  |Means4 |
 |-----|-----------------|---------|--------|--------|-------|
 |01|Seed storing|![image](https://user-images.githubusercontent.com/119671309/209457719-960aa808-bd95-4562-bc07-826a19e078a1.png)Bowl|![image](https://user-images.githubusercontent.com/119671309/209457768-dda59c69-04a5-4972-834d-36ebbd7fed13.png)box|![image](https://user-images.githubusercontent.com/119671309/209457827-c65ee108-5657-4802-8422-9cfa20288c51.png)glass tumbler|![image](https://user-images.githubusercontent.com/119671309/209457850-5d14b7ae-400a-4cd0-bbd2-f67f8eaa6521.png)clamshell container
+|02|Growing medium|![image](https://user-images.githubusercontent.com/119671309/209457892-d06d4f55-aa3c-4f07-9ba2-7f55e1e735bf.png)hemp mat|![image](https://user-images.githubusercontent.com/119671309/209457938-b009ed5e-5fab-4ad0-8a7f-b5a6af1ef457.png)vermiculites|![image](https://user-images.githubusercontent.com/119671309/209457969-da24af2d-de32-4112-aa60-dc575f37fb5b.png)coconut coir|![image](https://user-images.githubusercontent.com/119671309/209457981-9ded1904-98bc-4b43-98c3-3c15a32043b7.png)biostrate|
+
+
+
 
 
 
