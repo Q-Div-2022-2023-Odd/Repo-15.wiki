@@ -31,8 +31,9 @@ d. Subsystem 4:
 ![Screenshot 2023-01-23 181752](https://user-images.githubusercontent.com/119671309/214079861-20fd1158-2001-4bd1-a562-98e4aed62473.png)
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 # Bill of Materials:
+![BILL 2](https://user-images.githubusercontent.com/119914784/216224148-3d96dbf2-e6aa-4718-90de-5a3f2b556901.png)
 
-![Total Bill](https://user-images.githubusercontent.com/119914784/214478121-32164e67-8d87-4ad8-bb5f-b3297f539c91.png)
+
 
 
 # Flowcharts:
