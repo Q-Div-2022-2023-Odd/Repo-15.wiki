@@ -10,7 +10,7 @@ Table 1 Question  and  Answer
 |-----|------------------------------------------------------------|------------------------------------|-----------------------------|
 |01   |What  do you need ?                                         |  Microgreen system                 |        Objective            |
 |02   |What is your budget                                         |      4000/-                        |        Constraint           |
-|03   |Should the system be automatic or semiautomatic             |    Automatic                  |        Objective            |
+|03   |Should the system be automatic or semiautomatic             |   Semiautomatic                  |        Objective            |
 |04   |System should be fixed or portable                          |      portable                      |        Constraint           |
 |05   |What should be the size of system                           |      2ft*2ft*2ft                   |        Constraint           |
 |06   |Should the system be user friendly                          |      YES                           |        Objective            |
@@ -46,12 +46,12 @@ Table 1 Question  and  Answer
 
 |SI.NO|  OBJECTIVES |
 |-----|-------------|
-|01|System should be Automatic.|
+|01|System should be semiautomatic.|
 |02   |System should be portable.|
 |03   | System should be hygienic|
 |04  |  System should be User-friendly.|
 
-### Design a Automatic microgreen system, which is a hygienic ,it should be portable and user-friendly
+### Design a semiautomatic microgreen system, which is a hygienic ,it should be portable and user-friendly
 
 
 
@@ -73,7 +73,7 @@ Step 1: Prepare a list of design constraints
 
 ## Problem definition version 1.2 :-
 
-## Design a Automatic microgreen system, system must not exceed the volume of 2ft*2ft*2ft and 2.5-3.5 kg ofweight .Grown without soil,system should produce yeild in 7 days and  budget to build should not exceed Rs. 4000.
+## Design a semiautomatic microgreen system, system must not exceed the volume of 2ft*2ft*2ft and 2.5-3.5 kg ofweight .Grown without soil,system should produce yeild in 7 days and  budget to build should not exceed Rs. 4000.
 
 
 
@@ -94,7 +94,7 @@ Step 1: Prepare a list of design functions
 
 ## Problem definition version 1.3 :-
 
-## Design a Automatic microgreen system with the seed dispensing system and storing system it should be grown in source of light and it should be work around the clock
+## Design a semiautomatic microgreen system with the seed dispensing system and storing system it should be grown in source of light and it should be work around the clock
 
 
 
