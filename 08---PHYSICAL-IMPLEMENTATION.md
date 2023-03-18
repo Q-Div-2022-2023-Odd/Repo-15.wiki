@@ -8,4 +8,8 @@
 
 # 8.4 Final Model
 ![WhatsApp Image 2023-03-04 at 7 20 47 PM](https://user-images.githubusercontent.com/119914784/226109321-74a0ece8-c69f-42bb-b820-f30593759305.jpeg)
+
+
+
+
 ![WhatsApp Image 2023-03-18 at 6 56 20 PM](https://user-images.githubusercontent.com/119914784/226109339-c3b7c7bb-498d-460a-b6d8-a45da1018d00.jpeg)
