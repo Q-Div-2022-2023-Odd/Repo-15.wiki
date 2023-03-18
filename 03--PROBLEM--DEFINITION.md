@@ -1,4 +1,4 @@
-# NEED STATEMENT: # MICROGREEN SYSTEM
+# NEED STATEMENT: MICROGREEN SYSTEM
 
 # ARK Agritech startup is developing low cost automated systems to grow microgreens domestically,especially for urban city compact homes.Increasing nutri awarness has generated this global need.
 
